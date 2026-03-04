@@ -1,0 +1,142 @@
+/* =========================
+   Clean & Improved Auth CSS
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #e0e7ff, #f4f4f4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main Card Container */
+.container {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 14px;
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings */
+h2 {
+    margin-bottom: 25px;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Messages */
+.message {
+    color: #d9534f;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4b6cb7;
+    box-shadow: 0 0 0 2px rgba(75, 108, 183, 0.15);
+}
+
+/* Main Button */
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: none;
+    background-color: #4b6cb7;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #39559f;
+    transform: translateY(-1px);
+}
+
+/* Divider */
+.divider {
+    margin: 20px 0;
+    font-size: 0.9rem;
+    color: #777;
+    position: relative;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    height: 1px;
+    width: 40%;
+    background: #ddd;
+    position: absolute;
+    top: 50%;
+}
+
+.divider::before {
+    left: 0;
+}
+
+.divider::after {
+    right: 0;
+}
+
+/* Google Button Style */
+.google-btn {
+    margin-top: 10px;
+}
+
+.google-btn button {
+    background-color: #ffffff;
+    color: #444;
+    border: 1px solid #ddd;
+}
+
+.google-btn button:hover {
+    background-color: #f7f7f7;
+}
+
+/* Footer Links */
+.form-footer {
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+.form-footer a {
+    color: #4b6cb7;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+    .container {
+        padding: 25px 20px;
+    }
+}
